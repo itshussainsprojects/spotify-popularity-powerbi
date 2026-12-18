@@ -4,6 +4,12 @@ How well do genre and audio features explain a track's popularity? This project 
 
 **Portfolio by [Hussain Ali](https://github.com/itshussainsprojects)**
 
+## Project walkthrough
+
+The project turns a vague question about what makes a hit into a measurable regression problem. It cleans genre and audio-feature data, compares a Ridge baseline with tree models, then puts prediction errors and driver comparisons next to the descriptive charts. Start with the overview below, then use the model figures to see where prediction is still weak.
+
+![Power BI screenshot: track popularity, genre ranking and actual versus predicted popularity](images/power-bi-page-02.jpg)
+
 ## What it covers
 
 - Compare popularity distributions by genre and tier.
