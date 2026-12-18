@@ -12,6 +12,14 @@ How well do genre and audio features explain a track's popularity? This project 
 
 **Models compared:** Ridge regression, random forest and gradient boosting.
 
+## What the analysis found
+
+**Problem.** A hit/non-hit label hides how far predictions miss. The project treats popularity as a continuous score, so the error is interpretable in popularity points.
+
+**Approach.** Compare a Ridge baseline with Random Forest and Gradient Boosting on an 80/20 split. The notebook reports RMSE, MAE and R², plus five-fold cross-validation. Power BI separates genre comparisons, audio characteristics and model predictions into three views.
+
+**Evidence.** Random Forest reduced test RMSE from **21.95 to 18.68** versus Ridge (MAE **14.52**, R² **0.293**). Genre was the largest Random Forest importance feature (**0.383**), but importance is not causation. This is a modest predictive signal, not a reliable hit forecast.
+
 ## Power BI report pages
 
 - Genre and Popularity
